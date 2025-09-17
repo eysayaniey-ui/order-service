@@ -1,0 +1,26 @@
+[
+  {
+    "itemId": "SKU-1",
+    "price": 49.99,
+    "currency": "USD",
+    "available": true,
+    "discount": 5,
+    "finalPrice": 44.99
+  },
+  {
+    "itemId": "SKU-2",
+    "price": 99.99,
+    "currency": "USD",
+    "available": false,
+    "discount": 0,
+    "finalPrice": 99.99
+  },
+  {
+    "itemId": "SKU-3",
+    "price": 199.99,
+    "currency": "USD",
+    "available": true,
+    "discount": 20,
+    "finalPrice": 179.99
+  }
+]

@@ -1,0 +1,4 @@
+orderId,customerId,sku,qty,street,city,state,zip
+o1001,c123,SKU-1,2,123 Maple Street,Toronto,ON,M5H 2N2
+o1002,c124,SKU-2,1,456 Oak Avenue,Vancouver,BC,V6B 1A1
+o1003,c125,SKU-3,3,789 Pine Road,Montreal,QC,H3B 2Y5

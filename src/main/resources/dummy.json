@@ -1,0 +1,11 @@
+[
+  {
+  "itemId" : "SKU-1",
+  "newStock" : 1
+}, {
+  "itemId" : "SKU-2",
+  "newStock" : 11
+}, {
+  "itemId" : "SKU-3",
+  "newStock" : 10
+} ]
